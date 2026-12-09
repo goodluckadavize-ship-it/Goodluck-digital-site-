@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#081121">
+
+<title>Goodluck Digital | Websites and Graphic Design</title>
+<meta name="description" content="Goodluck Digital builds websites, designs graphics and creates digital solutions for businesses and individuals.">
+
+<style>
+/* 1. GENERAL SETTINGS */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+    --gold: #f5b544;
+    --navy: #0b1426;
+    --blue: #142746;
+    --mid: #111f38;
+    --light: #d4dbea;
+    --muted: #aebbd0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--navy);
+    color: #fff;
+    line-height: 1.7;
+}
+
+.container { width: 90%; max-width: 1150px; margin: auto; }
+section { padding: 85px 0; }
+
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+.section-heading { text-align: center; margin-bottom: 45px; }
+.section-heading small { color: var(--gold); font-weight: bold; letter-spacing: 2px; text-transform: uppercase; }
+.section-heading h2 { font-size: 35px; margin: 10px 0; line-height: 1.25; }
+.section-heading p { color: var(--light); max-width: 650px; margin: auto; }
+
+/* 2. NAVIGATION */
+header {
+    background: #081121;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.navbar {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 900;
+    color: var(--gold);
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.logo span { color: #fff; }
+
+.nav-links { display: flex; gap: 23px; flex-wrap: wrap; }
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-links a:hover { color: var(--gold); }
+
+.nav-links .nav-contact {
+    background: var(--gold);
+    color: var(--navy);
+    padding: 10px 18px;
+    border-radius: 5px;
+}
+
+.nav-links .nav-contact:hover { background: #fff; color: var(--navy); }
+
+/* 3. HERO */
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #0b1426, #142746);
+}
+
+.hero-content { max-width: 850px; margin: auto; padding: 100px 15px; }
+
+.label {
+    color: var(--gold);
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+.hero h1 { font-size: 40px; line-height: 1.2; margin-bottom: 25px; }
+.hero h1 span { color: var(--gold); }
+
+.hero-description {
+    max-width: 650px;
+    margin: 0 auto 32px;
+    color: var(--light);
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background: var(--gold);
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    margin: 7px;
+    border: 1px solid var(--gold);
+}
+
+.btn:hover { background: #fff; border-color: #fff; }
+
+.btn-outline { background: transparent; color: #fff; }
+
+/* 4. ABOUT */
+#about { background: var(--mid); }
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.about-visual {
+    min-height: 330px;
+    background: linear-gradient(135deg, #243b64, #f5b544);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.about-visual h3 { font-size: 32px; line-height: 1.3; }
+
+.about-text h2 { font-size: 32px; line-height: 1.25; margin-bottom: 20px; }
+.about-text h2 span { color: var(--gold); }
+.about-text p { color: var(--light); margin-bottom: 18px; }
+.about-text p.label { margin-bottom: 12px; }/* 5. SERVICES */
+.services-grid, .portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: var(--blue);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 10px;
+    padding: 30px 23px;
+}
+
+.service-card:hover { border-color: var(--gold); }
+
+.service-icon { font-size: 38px; margin-bottom: 15px; }
+.service-card h3 { color: var(--gold); margin-bottom: 12px; }
+.service-card p { color: var(--light); font-size: 15px; }
+
+/* 6. PORTFOLIO */
+#portfolio { background: var(--mid); }
+
+.project-card { background: var(--blue); border-radius: 10px; overflow: hidden; }
+
+.project-art {
+    min-height: 210px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.art-one { background: linear-gradient(135deg, #243b64, #536d9a); }
+.art-two { background: linear-gradient(135deg, #824c18, #f5b544); }
+.art-three { background: linear-gradient(135deg, #155b57, #142746); }
+
+.project-info { padding: 22px; }
+.project-info h3 { color: var(--gold); margin-bottom: 8px; }
+.project-info p { color: var(--light); font-size: 15px; }
+
+/* 7. WHY CHOOSE US */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    text-align: center;
+    padding: 25px 15px;
+    background: var(--blue);
+    border-radius: 8px;
+}
+
+.feature-card h3 { color: var(--gold); margin-bottom: 10px; }
+.feature-card p { color: var(--light); font-size: 15px; }
+
+/* 8. OUR BELIEF */
+#belief { background: var(--mid); }
+
+.quote {
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    border-left: 4px solid var(--gold);
+    background: var(--blue);
+    border-radius: 7px;
+    text-align: center;
+}
+
+.quote p { color: var(--light); font-style: italic; }
+.quote h3 { color: var(--gold); margin-top: 18px; }
+
+/* 9. CONTACT */
+.contact-box {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    background: var(--blue);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.contact-box p { margin: 16px 0; color: var(--light); }
+.contact-box a { color: var(--gold); overflow-wrap: anywhere; }
+
+.contact-box a.whatsapp-btn {
+    display: inline-block;
+    background: #168b50;
+    color: #fff;
+    padding: 14px 25px;
+    border-radius: 6px;
+    margin-top: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 10. FOOTER */
+footer { background: #060d19; padding: 45px 0 20px; text-align: center; }
+.footer-logo { font-size: 23px; color: var(--gold); font-weight: bold; margin-bottom: 10px; }
+footer p { color: var(--muted); font-size: 14px; }
+.footer-links { margin: 22px 0; }
+.footer-links a { color: #fff; text-decoration: none; margin: 8px; font-size: 14px; }
+.footer-links a:hover { color: var(--gold); }
+
+.copyright {
+    border-top: 1px solid #243047;
+    padding-top: 18px;
+    margin-top: 20px;
+}
+
+/* 11. MOBILE */
+@media (max-width: 850px) {
+    .about-grid { grid-template-columns: 1fr; }
+    .services-grid, .portfolio-grid, .features-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+    .navbar { flex-direction: column; padding: 18px 0; }
+    .nav-links { justify-content: center; gap: 13px; }
+    .nav-links a { font-size: 13px; }
+    .hero { min-height: 550px; }
+    .hero h1 { font-size: 32px; }
+    .services-grid, .portfolio-grid, .features-grid { grid-template-columns: 1fr; }
+    .section-heading h2 { font-size: 28px; }
+    .about-text h2 { font-size: 27px; }
+    section { padding: 65px 0; }
+    .contact-box { padding: 25px 15px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <nav class="navbar container">
+        <a href="#home" class="logo">GOODLUCK <span>DIGITAL</span></a>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact" class="nav-contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="label">Creative ideas. Digital excellence.</p>
+        <h1>Websites and design that help your business <span>get noticed.</span></h1>
+        <p class="hero-description">
+            Goodluck Digital builds modern websites and creative designs
+            for businesses and individuals who want a strong online presence.
+        </p>
+        <a href="#services" class="btn">See our services</a>
+        <a href="#contact" class="btn btn-outline">Get in touch</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="container about-grid">
+        <div class="about-visual">
+            <h3>Innovation<br>meets creativity</h3>
+        </div>
+        <div class="about-text">
+            <p class="label">About us</p>
+            <h2>We create <span>digital possibilities.</span></h2>
+            <p>
+                Goodluck Digital is a creative digital brand that helps
+                businesses and individuals build a professional online presence.
+            </p>
+            <p>
+                We believe technology and creativity open new opportunities.
+                Our mission is to deliver useful digital solutions that help
+                people communicate, grow and succeed.
+            </p>
+            <p>Our values are creativity, professionalism, innovation and quality.</p>
+            <a href="#contact" class="btn">Work with us</a>
+        </div>
+    </div>
+</section><!-- SERVICES -->
+<section id="services">
+    <div class="container">
+        <div class="section-heading">
+            <small>What we offer</small>
+            <h2>Our services</h2>
+            <p>Practical digital services built around your business goals.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>Website development</h3>
+                <p>Modern, mobile-friendly websites that are easy to use and easy to find.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🎨</div>
+                <h3>Graphic design</h3>
+                <p>Logos, branding, flyers and social media graphics that make you look professional.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">⚙️</div>
+                <h3>Digital solutions</h3>
+                <p>Simple digital tools and ideas that help your business work smarter.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+    <div class="container">
+        <div class="section-heading">
+            <small>Our work</small>
+            <h2>Sample concepts</h2>
+            <p>Example projects that show the kind of work we deliver.</p>
+        </div>
+        <div class="portfolio-grid">
+            <div class="project-card">
+                <div class="project-art art-one">BUSINESS WEBSITE</div>
+                <div class="project-info">
+                    <h3>Website design</h3>
+                    <p>A modern business website concept built for a strong online presence.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-art art-two">BRAND IDENTITY</div>
+                <div class="project-info">
+                    <h3>Creative branding</h3>
+                    <p>A branding concept focused on a clean, professional look.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-art art-three">DIGITAL PROJECT</div>
+                <div class="project-info">
+                    <h3>Digital solution</h3>
+                    <p>A digital concept designed around real business needs.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why-us">
+    <div class="container">
+        <div class="section-heading">
+            <small>Our values</small>
+            <h2>Why choose Goodluck Digital?</h2>
+            <p>Great digital work starts with good ideas and real commitment.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Creativity</h3>
+                <p>Fresh ideas for every project.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Professionalism</h3>
+                <p>Clear communication and attention to quality.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Innovation</h3>
+                <p>Technology used to build better digital experiences.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Commitment</h3>
+                <p>Dedicated to learning, improving and meeting your needs.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- OUR BELIEF -->
+<section id="belief">
+    <div class="container">
+        <div class="section-heading">
+            <small>Our promise</small>
+            <h2>What we believe</h2>
+        </div>
+        <blockquote class="quote">
+            <p>
+                "Every great business begins with an idea. With creativity,
+                dedication and the right digital tools, that idea can become
+                something remarkable."
+            </p>
+            <h3>Goodluck Digital</h3>
+        </blockquote>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div class="container">
+        <div class="section-heading">
+            <small>Let's connect</small>
+            <h2>Start a conversation</h2>
+            <p>Have a project in mind? Tell us about it and we will reply as soon as we can.</p>
+        </div>
+        <div class="contact-box">
+            <p>
+                <strong>Email</strong><br>
+                <a href="mailto:goodluckdegital@gmail.com">goodluckdegital@gmail.com</a>
+            </p>
+            <p>
+                <strong>Phone</strong><br>
+                <a href="tel:+2347078826917">0707 882 6917</a>
+            </p>
+            <a href="https://wa.me/2347078826917" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+                Chat with us on WhatsApp
+            </a>
+        </div>
+    </div>
+</section>
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="footer-logo">GOODLUCK DIGITAL</div>
+        <p>Creative ideas. Digital excellence.</p>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <p class="copyright">&copy; 2026 Goodluck Digital. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="footer-logo">GOODLUCK DIGITAL</div>
+        <p>Creative ideas. Digital excellence.</p>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <p class="copyright">&copy; 2026 Goodluck Digital. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
